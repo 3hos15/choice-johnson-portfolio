@@ -1,261 +1,252 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Choice Johnson Projects</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/subject.css">
-  <link rel="stylesheet" href="styles/global.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
   <link rel="icon" type="image/png" href="images/starcj.png">
-
+  <link rel="stylesheet" href="css/projects.css">
 </head>
+
 <body>
 
-  <input type="checkbox" id="nav-toggle" hidden>
-
-  <nav id="nav">
-    <a class="nav-logo" href="index.html">Choice Johnson :)</a>
-    <div id="nav-links">
-      <a class="nav-link" href="subjects.html">Projects</a>
-      <a class="nav-link" href="visual.html">Visual</a>
-      <a class="nav-link" href="aboutme.html">About me</a>
-      <a class="nav-link" href="contact.html">Contact →</a>
-    </div>
-    <label for="nav-toggle" id="nav-hamburger" aria-label="Toggle menu"></label>
-  </nav>
-
-  <div id="nav-mobile">
-    <a class="nav-mobile-link" href="subjects.html">Projects</a>
-    <a class="nav-mobile-link" href="visual.html">Visual</a>
-    <a class="nav-mobile-link" href="aboutme.html">About me</a>
-    <a class="nav-mobile-link" href="contact.html">Contact →</a>
-  </div>
-
+  <header class="nav">
+    <a class="nav-logo" href="index.html">Choice Johnson</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="subjects.html" aria-current="page">Projects</a>
+      <a href="visual.html">Visual</a>
+      <a href="aboutme.html">About me</a>
+      <a href="aboutme.html#connect">Contact</a>
+    </nav>
+  </header>
 
   <main id="subjects">
 
-    <section class="subject subject--flip" id="css">
-      <div class="subject-inner">
-        <div class="subject-text reveal">
-          <h2 class="subject-title">CSS</h2>
-          <p class="subject-desc">
-            This project taught me that CSS is so much more than just styling. I discovered how you can add interaction and animation with CSS alone, no JavaScript needed, using tricks like <code>:has()</code> and <code>:checked</code>. <br> <br>
-
-            I got to play around with techniques like scroll-driven animations, gradients, grid, container queries and masks. Not everything clicked right away, but applying these directly in my own control panel project taught me a ton.
-          </p>
-          <a class="subject-link" href="https://3hos15.github.io/css-wdd/" target="_blank" rel="noopener">
-            View project <span class="link-arrow">→</span>
-          </a>
-        </div>
-        <div class="subject-image reveal">
-          <a href="https://3hos15.github.io/css-wdd/" target="_blank" rel="noopener">
-            <img src="images/css.png" alt="Screenshot of CSS project">
-          </a>
-        </div>
-      </div>
+    <section class="head">
+      <h1>Projects</h1>
+      <p class="lede">Websites, prototypes and posters from my studies in Communication &amp; Multimedia Design.</p>
     </section>
 
-    <section class="subject" id="bt">
-      <div class="subject-inner">
-        <div class="subject-text reveal">
-          <h2 class="subject-title">Browser Tech</h2>
-          <p class="subject-desc">
-            I used this project to design and build a form, and ended up learning a lot about HTML structure, validation and accessibility along the way. I worked with CSS and JavaScript validation, sessionStorage and datalists, and found myself focusing more and more on how a user actually moves through a form rather than just the technical side of things. <br><br>
+    <nav class="index" aria-label="All projects" id="index"></nav>
 
-            A big takeaway was that native HTML can already do a lot, and custom solutions aren't always better, especially when it comes to complexity and accessibility. I also learned to think more carefully about usability, clear labels, and supporting different users through things like aria-attributes and proper error messages.
-          </p>
-          <a class="subject-link" href="https://3hos15.github.io/browsertech/" target="_blank" rel="noopener">
-            View project <span class="link-arrow">→</span>
-          </a>
-        </div>
-        <div class="subject-image reveal">
-          <a href="https://3hos15.github.io/browsertech/" target="_blank" rel="noopener">
-            <img src="images/bt.png" alt="Screenshot of BT project">
-          </a>
+    <article class="project project--flip reveal" id="css">
+      <span class="num mono">01</span>
+      <h2>CSS</h2>
+      <div class="text">
+        <p>This project taught me that CSS is so much more than just styling. I discovered how you can add interaction
+          and animation with CSS alone, no JavaScript needed, using tricks like <code>:has()</code> and
+          <code>:checked</code>.</p>
+        <p>I got to play around with techniques like scroll-driven animations, gradients, grid, container queries and
+          masks. Not everything clicked right away, but applying these directly in my own control panel project taught
+          me a ton.</p>
+        <div class="links"><a href="https://3hos15.github.io/css-wdd/" target="_blank" rel="noopener">View project →</a>
         </div>
       </div>
-    </section>
+      <div class="media">
+        <a class="shot" href="https://3hos15.github.io/css-wdd/" target="_blank" rel="noopener"><img
+            src="images/css.png" alt="Screenshot of CSS project" loading="lazy" onerror="this.remove()"></a>
+      </div>
+    </article>
 
-    <section class="subject subject--flip" id="hackathon">
-      <div class="subject-inner">
-        <div class="subject-text reveal">
-          <h2 class="subject-title">Hackathon</h2>
-          <p class="subject-desc">
-            I took part in a hackathon with team The VOID, where we built a website for SRON - Nebula Xplorer in 4 days. It was an intense, but working with my teammates was genuinely fun and I learned a lot from it. <br><br>
+    <article class="project reveal" id="bt">
+      <span class="num mono">02</span>
+      <h2>Browser Tech</h2>
+      <div class="text">
+        <p>I used this project to design and build a form, and ended up learning a lot about HTML structure, validation
+          and accessibility along the way. I worked with CSS and JavaScript validation, sessionStorage and datalists,
+          and found myself focusing more and more on how a user actually moves through a form rather than just the
+          technical side of things.</p>
+        <p>A big takeaway was that native HTML can already do a lot, and custom solutions aren't always better,
+          especially when it comes to complexity and accessibility. I also learned to think more carefully about
+          usability, clear labels, and supporting different users through things like aria-attributes and proper error
+          messages.</p>
+        <div class="links"><a href="https://3hos15.github.io/browsertech/" target="_blank" rel="noopener">View project
+            →</a></div>
+      </div>
+      <div class="media">
+        <a class="shot" href="https://3hos15.github.io/browsertech/" target="_blank" rel="noopener"><img
+            src="images/bt.png" alt="Screenshot of Browser Tech project" loading="lazy" onerror="this.remove()"></a>
+      </div>
+    </article>
 
-            Working in a team meant we had to switch gears fast and make decisions under real time pressure. In the end our team took first place, which made the whole thing even more rewarding.
-          </p>
-          <a class="subject-link" href="https://alishasoedamah.github.io/hackaton/" target="_blank" rel="noopener">
-            View project <span class="link-arrow">→</span>
-          </a>
-        </div>
-        <div class="subject-image reveal">
-          <a href="https://alishasoedamah.github.io/hackaton/" target="_blank" rel="noopener">
-            <img src="images/hackathon.png" alt="Screenshot of Hackathon project">
-          </a>
+    <article class="project project--flip reveal" id="hackathon">
+      <span class="num mono">03</span>
+      <h2>Hackathon</h2>
+      <div class="text">
+        <p>I took part in a hackathon with team The VOID, where we built a website for SRON - Nebula Xplorer in 4 days.
+          It was intense, but working with my teammates was genuinely fun and I learned a lot from it.</p>
+        <p>Working in a team meant we had to switch gears fast and make decisions under real time pressure. In the end
+          our team took first place, which made the whole thing even more rewarding.</p>
+        <div class="links"><a href="https://alishasoedamah.github.io/hackaton/" target="_blank" rel="noopener">View
+            project →</a></div>
+      </div>
+      <div class="media">
+        <a class="shot" href="https://alishasoedamah.github.io/hackaton/" target="_blank" rel="noopener"><img
+            src="images/hackathon.png" alt="Screenshot of Hackathon project" loading="lazy" onerror="this.remove()"></a>
+      </div>
+    </article>
+
+    <article class="project reveal" id="api">
+      <span class="num mono">04</span>
+      <h2>API</h2>
+      <div class="text">
+        <p>The Sky Above is an API based website made with Astro and is live on OnRender. It takes your location and
+          shows you the position of the sun and moon above you. You can also search for any city in the world and
+          compare those positions to each other.</p>
+        <p>Working with APIs like geolocation, Open-Meteo and astronomy data showed me how powerful external data can be
+          when you combine it well. Building with APIs was genuinely satisfying, but it also demanded a solid
+          understanding of async code, documentation and structure.</p>
+        <div class="links"><a href="https://space-above.onrender.com" target="_blank" rel="noopener">View project →</a>
         </div>
       </div>
-    </section>
+      <div class="media">
+        <a class="shot" href="https://space-above.onrender.com" target="_blank" rel="noopener"><img src="images/api.png"
+            alt="Screenshot of The Sky Above, the API project" loading="lazy" onerror="this.remove()"></a>
+      </div>
+    </article>
 
-    <section class="subject" id="api">
-      <div class="subject-inner">
-        <div class="subject-text reveal">
-          <h2 class="subject-title">API</h2>
-          <p class="subject-desc">
-            The Sky Above is an API based website made with Astro and is live on OnRender. It takes your location and shows you the position of the sun and moon above you. You can also search for any city in the world and compare those positions to each other. <br><br>
-           Working with APIs like geolocation, Open-Meteo and astronomy data showed me how powerful external data can be when you combine it well. Building with APIs was genuinely satisfying, but it also demanded a solid understanding of async code, documentation and structure. 
-          </p>
-          <a class="subject-link" href="https://space-above.onrender.com" target="_blank" rel="noopener">
-            View project <span class="link-arrow">→</span>
-          </a>
-        </div>
-        <div class="subject-image reveal">
-          <a href="https://space-above.onrender.com" target="_blank" rel="noopener">
-            <img src="images/api.png" alt="Screenshot of API project">
-          </a>
+    <article class="project project--flip reveal" id="hcd">
+      <span class="num mono">05</span>
+      <h2>HCD</h2>
+      <div class="text">
+        <p>For this project I had to make a website that was only useful for one person, Darice. She became deaf at a
+          later stage in her life, and wanted a website that would make her enjoy watching films more. I ran several
+          rounds of testing with Darice, who ended up playing the biggest role in sharpening my concept. The first tests
+          made it clear that my ideas were still too abstract and that I was focusing too much on color and visual
+          effects. Her main feedback was that clarity, calmness and being able to follow who's speaking matter way more
+          than decorative elements.</p>
+        <p>Based on that feedback I adjusted the design step by step. Colors became less dominant and more supportive,
+          while I put more emphasis on subtitles, speaker indication and subtle animations that support the content
+          instead of distracting from it.</p>
+        <p>The end result is an interface that's less experimental and visually busy, but fits her needs much better:
+          clear, readable and easy to follow. The feel now comes not from standalone effects but from small, subtle
+          interactions that strengthen the experience without disrupting the text.</p>
+        <div class="links"><a href="https://3hos15.github.io/wdd-hcd/" target="_blank" rel="noopener">View project →</a>
         </div>
       </div>
-    </section>
+      <div class="media">
+        <a class="shot" href="https://3hos15.github.io/wdd-hcd/" target="_blank" rel="noopener"><img
+            src="images/hcd.png" alt="Screenshot of HCD project" loading="lazy" onerror="this.remove()"></a>
+      </div>
+    </article>
 
-    <section class="subject subject--flip" id="hcd">
-      <div class="subject-inner">
-        <div class="subject-text reveal">
-          <h2 class="subject-title">HCD</h2>
-          <p class="subject-desc">
-            For this project I had to make a website that was only usefull for one person, this person is Darice. She became deaf at a later stage in her life, she wanted a website that would make her enjoy watching films more. I ran several rounds of testing with Darice, who ended up playing the biggest role in sharpening my concept. The first tests made it clear that my ideas were still too abstract and that I was focusing too much on color and visual effects. Her main feedback was that clarity, calmness and being able to follow who's speaking matter way more than decorative elements. <br><br>
-
-            Based on that feedback I adjusted the design step by step. Colors became less dominant and more supportive, while I put more emphasis on subtitles, speaker indication and subtle animations that support the content instead of distracting from it. <br><br>
-
-            The end result is an interface that's less experimental and visually busy, but fits her needs much better: clear, readable and easy to follow. The feel now comes not from standalone effects but from small, subtle interactions that strengthen the experience without disrupting the text.
-          </p>
-          <a class="subject-link" href="https://3hos15.github.io/wdd-hcd/" target="_blank" rel="noopener">
-            View project <span class="link-arrow">→</span>
-          </a>
-        </div>
-        <div class="subject-image reveal">
-          <a href="https://3hos15.github.io/wdd-hcd/" target="_blank" rel="noopener">
-            <img src="images/hcd.png" alt="Screenshot of HCD project">
-          </a>
+    <article class="project reveal" id="meesterproef">
+      <span class="num mono">06</span>
+      <h2>Meesterproef</h2>
+      <div class="text">
+        <p>As the final project of the Web Design and Development minor, I worked with a team to build a digital
+          learning platform for Stichting Mensenkenners, an organization that trains staff in (semi-)public spaces to
+          interact more inclusively with people with disabilities. 8 out of 10 interactions in public spaces feel
+          uncomfortable for someone with a disability, not because of physical barriers, but because of social
+          awkwardness.</p>
+        <p>We turned their existing in-person training into a self-paced online platform with a personal dashboard,
+          interactive modules on awareness, perspective and accessibility, a disability simulator and progress tracking.
+          It's built with HTML, CSS and JavaScript in Astro, Supabase for authentication and the database, and a custom
+          API for the course content.</p>
+        <div class="links">
+          <a href="https://vlekkeloos-meesterproef.onrender.com/" target="_blank" rel="noopener">View live site →</a>
+          <a href="https://github.com/Haddoun1/vlekkeloos-meesterproef" target="_blank" rel="noopener">View code →</a>
         </div>
       </div>
-    </section>
+      <div class="media">
+        <a class="shot" href="https://vlekkeloos-meesterproef.onrender.com/" target="_blank" rel="noopener"><img
+            src="images/meesterproef.png" alt="Screenshot of Meesterproef project" loading="lazy"
+            onerror="this.remove()"></a>
+      </div>
+    </article>
 
-        <section class="subject" id="meesterproef">
-      <div class="subject-inner">
-        <div class="subject-text reveal">
-          <h2 class="subject-title">Meesterproef</h2>
-          <p class="subject-desc">
-            As the final project of the Web Design and Development minor, I worked with a team to build a digital learning platform for Stichting Mensenkenners, an organization that trains staff in (semi-)public spaces to interact more inclusively with people with disabilities. 8 out of 10 interactions in public spaces feel uncomfortable for someone with a disability, not because of physical barriers, but because of social awkwardness. <br><br>
-
-            We turned their existing in-person training into a self-paced online platform with a personal dashboard, interactive modules on awareness, perspective and accessibility, a disability simulator and progress tracking. It's built with HTML, CSS and JavaScript in Astro, Supabase for authentication and the database, and a custom API for the course content.
-          </p>
-          <a class="subject-link" href="https://github.com/Haddoun1/vlekkeloos-meesterproef" target="_blank" rel="noopener">
-            View project <span class="link-arrow">→</span>
-          </a>
-        </div>
-        <div class="subject-image reveal">
-          <a href="https://vlekkeloos-meesterproef.onrender.com/" target="_blank" rel="noopener">
-            <img src="images/meesterproef.png" alt="Screenshot of Meesterproef project">
-          </a>
+    <article class="project project--flip reveal" id="fchyena">
+      <span class="num mono">07</span>
+      <h2>FC Hyena remake</h2>
+      <div class="text">
+        <p>For this frontend assignment I rebuilt the <a href="https://fchyena.nl/" target="_blank" rel="noopener">FC
+            Hyena website</a> completely from scratch. Along the way I also improved its accessibility by adding both
+          light and dark mode, and making sure it works well with screen readers and other assistive tech.</p>
+        <p>Unfortunately, FC Hyena has rebranded and the original website is no longer available :(.</p>
+        <div class="links"><a href="https://3hos15.github.io/fchyena/" target="_blank" rel="noopener">View project →</a>
         </div>
       </div>
-    </section>
+      <div class="media">
+        <a class="shot" href="https://3hos15.github.io/fchyena/" target="_blank" rel="noopener"><img
+            src="images/fchyena.png" alt="Screenshot of FC Hyena remake website" loading="lazy"
+            onerror="this.remove()"></a>
+      </div>
+    </article>
 
-    <section class="subject subject--flip" id="fchyena">
-      <div class="subject-inner">
-        <div class="subject-text reveal">
-          <h2 class="subject-title">FC Hyena remake</h2>
-          <p class="subject-desc">
-            For this frontend assignment I rebuilt the <a class="fchyena-link" href="https://fchyena.nl/" target="_blank" rel="noopener">FC Hyena website</a> completely from scratch. Along the way I also improved its accessibility by adding both light and dark mode, and making sure it works well with screen readers and other assistive tech. <br><br>
-
-            You might actually recognize the layout, I used it as the foundation for this very portfolio.
-          </p>
-          <a class="subject-link" href="https://3hos15.github.io/fchyena/" target="_blank" rel="noopener">
-            View project <span class="link-arrow">→</span>
-          </a>
-        </div>
-        <div class="subject-image reveal">
-          <a href="https://3hos15.github.io/fchyena/" target="_blank" rel="noopener">
-            <img src="images/fchyena.png" alt="Screenshot of FC Hyena remake website">
-          </a>
+    <article class="project reveal" id="loveme">
+      <span class="num mono">08</span>
+      <h2>Love Me</h2>
+      <div class="text">
+        <p>Love Me is a playful little interactive website where you press buttons to keep a heart beating just right.
+        </p>
+        <p>It's built with pretty basic JavaScript. This was one of my first times using JavaScript, so it holds a
+          special place for me.</p>
+        <div class="links"><a href="https://3hos15.github.io/loveme/" target="_blank" rel="noopener">View project →</a>
         </div>
       </div>
-    </section>
+      <div class="media">
+        <a class="shot" href="https://3hos15.github.io/loveme/" target="_blank" rel="noopener"><img
+            src="images/loveme.png" alt="Love Me website screenshot" loading="lazy" onerror="this.remove()"></a>
+      </div>
+    </article>
 
-    <section class="subject" id="loveme">
-      <div class="subject-inner">
-        <div class="subject-text reveal">
-          <h2 class="subject-title">Love Me</h2>
-          <p class="subject-desc">
-            Love Me is a playful little interactive website where you press buttons to keep a heart beating just right. <br><br>
-
-            It's built with pretty basic JavaScript, this was one of my first times using JavaScript, so it holds a special place for me.
-          </p>
-          <a class="subject-link" href="https://3hos15.github.io/loveme/" target="_blank" rel="noopener">
-            View project <span class="link-arrow">→</span>
-          </a>
-        </div>
-        <div class="subject-image reveal">
-          <a href="https://3hos15.github.io/loveme/" target="_blank" rel="noopener">
-            <img src="images/loveme.png" alt="Love Me website screenshot">
-          </a>
+    <article class="project project--flip reveal" id="pcj">
+      <span class="num mono">09</span>
+      <h2>Public City Jazz</h2>
+      <div class="text">
+        <p>For this assignment I designed a multi-device interactive poster for Public City Jazz, styled after the house
+          style of the Municipality of Rotterdam.</p>
+        <p>Alongside the prototype I also made a motion poster in Adobe Illustrator, inspired by a track from one of the
+          performing artists.</p>
+        <div class="links">
+          <a href="https://www.figma.com/design/15cP1gailok98Ez4AQsPTw/Public-City-Jazz?node-id=0-1&t=fm1t9fZKSFxLtEQC-1"
+            target="_blank" rel="noopener">View Figma prototype →</a>
+          <a href="https://youtube.com/shorts/_RTE9Ctt_pE?feature=share" target="_blank" rel="noopener">View motion
+            poster →</a>
         </div>
       </div>
-    </section>
-
-    <section class="subject subject--flip" id="pcj">
-      <div class="subject-inner">
-        <div class="subject-text reveal">
-          <h2 class="subject-title">Public City Jazz</h2>
-          <p class="subject-desc">
-            For this assignment I designed a multi-device interactive poster for Public City Jazz, styled after the house style of the Municipality of Rotterdam. <br><br>
-
-            Alongside the prototype I also made a motion poster in Adobe Illustrator, inspired by a track from one of the performing artists.
-          </p>
-          <a class="subject-link" href="https://www.figma.com/design/15cP1gailok98Ez4AQsPTw/Public-City-Jazz?node-id=0-1&t=fm1t9fZKSFxLtEQC-1" target="_blank" rel="noopener">
-            View Figma prototype <span class="link-arrow">→</span>
-          </a>
-          <a class="subject-link" href="https://youtube.com/shorts/_RTE9Ctt_pE?feature=share" target="_blank" rel="noopener">
-            View motion poster <span class="link-arrow">→</span>
-          </a>
-        </div>
-        <div class="subject-image reveal">
-          <a href="https://www.figma.com/design/15cP1gailok98Ez4AQsPTw/Public-City-Jazz?node-id=0-1&t=8rlyrX6Bg1FUesWt-1" target="_blank" rel="noopener">
-            <img src="images/pcjfigma.png" alt="Public City Jazz Figma prototype">
-          </a>
-          <a href="https://youtube.com/shorts/_RTE9Ctt_pE?feature=share" target="_blank" rel="noopener">
-            <img src="images/pcjposter.png" alt="Public City Jazz motion poster">
-          </a>
-        </div>
+      <div class="media">
+        <a class="shot"
+          href="https://www.figma.com/design/15cP1gailok98Ez4AQsPTw/Public-City-Jazz?node-id=0-1&t=fm1t9fZKSFxLtEQC-1"
+          target="_blank" rel="noopener"><img src="images/pcjfigma.png" alt="Public City Jazz Figma prototype"
+            loading="lazy" onerror="this.remove()"></a>
+        <a class="shot" href="https://youtube.com/shorts/_RTE9Ctt_pE?feature=share" target="_blank" rel="noopener"><img
+            src="images/pcjposter.png" alt="Public City Jazz motion poster" loading="lazy" onerror="this.remove()"></a>
       </div>
-    </section>
+    </article>
 
-    <section class="subject" id="pinqponq">
-      <div class="subject-inner">
-        <div class="subject-text reveal">
-          <h2 class="subject-title">pinq your ponq</h2>
-          <p class="subject-desc">
-            For this Human Computer Interaction assignment I designed an extension of the pinqponq website, letting users customize their own bag. <br><br>
-
-            'pinq your ponq' sticks closely to pinqponq's original house style, and was made as a static prototype in Adobe Illustrator.
-          </p>
-          <a class="subject-link" href="pdfs/pinqypurponq.pdf" target="_blank" rel="noopener">
-            View PDF <span class="link-arrow">→</span>
-          </a>
-        </div>
-        <div class="subject-image reveal">
-          <a href="pdfs/pinqypurponq.pdf" target="_blank" rel="noopener">
-            <img src="images/pinqyourponqhci.png" alt="Pinq your Ponq prototype screenshot">
-          </a>
-        </div>
+    <article class="project reveal" id="pinqponq">
+      <span class="num mono">10</span>
+      <h2>pinq your ponq</h2>
+      <div class="text">
+        <p>For this Human Computer Interaction assignment I designed an extension of the pinqponq website, letting users
+          customize their own bag.</p>
+        <p>'pinq your ponq' sticks closely to pinqponq's original house style, and was made as a static prototype in
+          Adobe Illustrator.</p>
+        <div class="links"><a href="pdfs/pinqypurponq.pdf" target="_blank" rel="noopener">View PDF →</a></div>
       </div>
-    </section>
+      <div class="media">
+        <a class="shot" href="pdfs/pinqypurponq.pdf" target="_blank" rel="noopener"><img
+            src="images/pinqyourponqhci.png" alt="Pinq your Ponq prototype screenshot" loading="lazy"
+            onerror="this.remove()"></a>
+      </div>
+    </article>
+
 
   </main>
-  <script src="script/palette.js"></script>
 
+  <button class="totop" id="totop" type="button">Back to top <svg viewBox="0 0 24 24" aria-hidden="true">
+      <polygon
+        points="12.00,1.50 14.76,8.70 22.46,9.10 16.47,13.95 18.47,21.40 12.00,17.20 5.53,21.40 7.53,13.95 1.54,9.10 9.24,8.70" />
+    </svg></button>
+
+  <script src="js/projects.js"></script>
 </body>
+
 </html>

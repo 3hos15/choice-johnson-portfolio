@@ -1,109 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Choice Johnson — About</title>
+  <title>Choice Johnson About</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/about.css">
-  <link rel="stylesheet" href="styles/global.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
   <link rel="icon" type="image/png" href="images/starcj.png">
+  <link rel="stylesheet" href="css/about.css">
 </head>
+
 <body>
-  <input type="checkbox" id="nav-toggle" hidden>
 
-  <nav id="nav">
-    <a class="nav-logo" href="index.html">Choice Johnson :)</a>
-    <div id="nav-links">
-      <a class="nav-link" href="subjects.html">Projects</a>
-      <a class="nav-link" href="visual.html">Visual</a>
-      <a class="nav-link nav-link--active" href="aboutme.html">About me</a>
-      <a class="nav-link" href="contact.html">Contact →</a>
-    </div>
-    <label for="nav-toggle" id="nav-hamburger" aria-label="Toggle menu"></label>
-  </nav>
-
-  <div id="nav-mobile">
-    <a class="nav-mobile-link" href="subjects.html">Projects</a>
-    <a class="nav-mobile-link" href="visual.html">Visual</a>
-    <a class="nav-mobile-link" href="aboutme.html">About me</a>
-    <a class="nav-mobile-link" href="contact.html">Contact →</a>
-  </div>
+  <header class="nav">
+    <a class="nav-logo" href="index.html">Choice Johnson</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="subjects.html">Projects</a>
+      <a href="visual.html">Visual</a>
+      <a href="aboutme.html" aria-current="page">About me</a>
+      <a href="aboutme.html#connect">Contact</a>
+    </nav>
+  </header>
 
   <main id="about">
 
-    <div id="about-intro">
-      <div id="about-label">About me</div>
-      <h1 id="about-name">Choice<br><em>Johnson</em></h1>
-      <p id="about-tag">CMD Amsterdam &nbsp;·&nbsp; Frontend & UX &nbsp;·&nbsp; Amsterdam</p>
-    </div>
+    <section class="head">
+      <h1>About me</h1>
+    </section>
 
-    <div id="about-grid">
-
-      <div id="about-image-wrap">
-        <div id="about-image">
-          <img src="images/choicejohnson.jpeg" alt="Photo of Choice Johnson">
+    <div class="intro">
+      <p class="statement reveal">Hi there! I'm Choice Johnson, 22 years old and currently studying Communication &amp;
+        Multimedia Design at the University of Applied Sciences in Amsterdam. I've explored various paths in my studies,
+        but CMD Amsterdam is where I found my place, and my Cum Laude in the first year reflects how much that clicked.
+      </p>
+      <div class="portrait-wrap reveal">
+        <div class="portrait"><img src="images/choicejohnson.jpg" alt="Photo of Choice Johnson" onerror="this.remove()">
         </div>
       </div>
-
-      <div id="about-content">
-
-        <section class="about-block">
-          <span class="about-block-label">Who</span>
-          <p class="about-block-text">Hi there! I'm Choice Johnson, 22 years old and currently studying Communication & Multimedia Design at the University of Applied Sciences in Amsterdam. I've explored various paths in my studies, but CMD Amsterdam is where I found my place, and my Cum Laude in the first year reflects how much that clicked.</p>
-        </section>
-
-        <section class="about-block">
-          <span class="about-block-label">Background</span>
-          <p class="about-block-text"> Before CMD I studied Fashion Tailoring at MBO level. Although I've got my diploma, I realized that I saw making clothes more as a hobby than a career. I did know that i wanted to continue studying and being creative, so after some searching I found CMD. Creativity combined with technology, a perfect fit for me. </p>
-
-          
-        </section>
-
-        <section class="about-block">
-          <span class="about-block-label">Skills</span>
-          <div class="about-block-skills">
-            <p class="about-block-text">Through my studies I've picked up a range of design, development, and visual tools.</p>
-            <ul class="about-skills-list">
-              <li>HTML, CSS &amp; JavaScript</li>
-              <li>Astro</li>
-              <li>Figma</li>
-              <li>Adobe Illustrator, Photoshop &amp; Lightroom</li>
-              <li>Photography — digital &amp; analogue</li>
-            </ul>
-            <p class="about-block-text">I'm always looking to add to this list.</p>
-          </div>
-        </section>
-
-        <section class="about-block">
-          <span class="about-block-label">Besides</span>
-          <p class="about-block-text">Alongside studying fulltime, I work as a speciality coffee barista. It keeps me grounded. Meeting people, being present, helping in a small but real way.</p>
-        </section>
-
-        <section class="about-block">
-          <span class="about-block-label">Connect</span>
-          <div class="about-links">
-            <a class="about-link" href="mailto:choice.johnson@hotmail.com">
-              <span class="about-link-label">E-mail</span>
-              <span class="about-link-value">choice.johnson@hotmail.com →</span>
-            </a>
-            <a class="about-link" href="https://www.linkedin.com/in/choice-johnson-191104305/" target="_blank" rel="noopener">
-              <span class="about-link-label">LinkedIn</span>
-              <span class="about-link-value">Choice Johnson →</span>
-            </a>
-            <a class="about-link" href="https://github.com/3hos15" target="_blank" rel="noopener">
-              <span class="about-link-label">GitHub</span>
-              <span class="about-link-value">3hos15 →</span>
-            </a>
-          </div>
-        </section>
-      </div>
     </div>
+
+    <div class="cols">
+      <section class="block reveal">
+        <span class="mono">Background</span>
+        <p>Before CMD I studied Fashion Tailoring at MBO level. Although I've got my diploma, I realized that I saw
+          making clothes more as a hobby than a career. I did know that I wanted to continue studying and being
+          creative, so after some searching I found CMD. Creativity combined with technology, a perfect fit for me.</p>
+      </section>
+      <section class="block reveal">
+        <span class="mono">Skills</span>
+        <p>Through my studies I've picked up a range of design, development, and visual tools.</p>
+        <ul class="skills">
+          <li>HTML, CSS &amp; JavaScript</li>
+          <li>Astro</li>
+          <li>Figma</li>
+          <li>Adobe Illustrator, Photoshop &amp; Lightroom</li>
+          <li>Photography, digital &amp; analogue</li>
+        </ul>
+        <p>I'm always looking to add to this list.</p>
+      </section>
+      <section class="block reveal">
+        <span class="mono">Besides</span>
+        <p>Alongside studying fulltime, I work as a speciality coffee barista. It keeps me grounded. Meeting people,
+          being present, helping in a small but real way.</p>
+      </section>
+    </div>
+
+    <section class="connect reveal" id="connect">
+      <span class="mono">Connect</span>
+      <div class="links">
+        <a class="link" href="mailto:choice.johnson@hotmail.com"><span class="l">E-mail</span><span
+            class="v">choice.johnson@hotmail.com &rarr;</span></a>
+        <a class="link" href="https://www.linkedin.com/in/choice-johnson-191104305/" target="_blank"
+          rel="noopener"><span class="l">LinkedIn</span><span class="v">Choice Johnson &rarr;</span></a>
+        <a class="link" href="https://github.com/3hos15" target="_blank" rel="noopener"><span
+            class="l">GitHub</span><span class="v">3hos15 &rarr;</span></a>
+      </div>
+    </section>
 
   </main>
 
-  <script src="script/palette.js"></script>
+  <button class="totop" id="totop" type="button">Back to top <svg viewBox="0 0 24 24" aria-hidden="true">
+      <polygon
+        points="12.00,1.50 14.76,8.70 22.46,9.10 16.47,13.95 18.47,21.40 12.00,17.20 5.53,21.40 7.53,13.95 1.54,9.10 9.24,8.70" />
+    </svg></button>
+
+  <script src="js/about.js"></script>
 </body>
+
 </html>

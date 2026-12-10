@@ -1,47 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Choice Johnson Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/style.css">
-  <link rel="stylesheet" href="styles/global.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Mono:wght@400;500&family=Pinyon+Script&display=swap"
+    rel="stylesheet">
   <link rel="icon" type="image/png" href="images/starcj.png">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
-  <div id="bg-text" aria-hidden="true">
-    <h1 id="bg-name">Choice Johnson :)</h1>
-  </div>
 
-  <div id="ordered-view">
-    <nav id="ordered-nav">
-      <span id="ordered-logo">Choice Johnson :)</span>
-      <a class="olink" href="contact.html">Contact →</a>
+<body>
+  <header class="nav">
+    <a class="nav-logo" href="index.html">Choice Johnson</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="subjects.html">Projects</a><a href="visual.html">Visual</a><a href="aboutme.html">About</a><a
+        href="aboutme.html#connect">Contact</a>
     </nav>
-    <div id="ordered-body">
-      <div id="ordered-content">
-        <h2 id="ordered-heading">I'm Choice<br>This is my portfolio :)</h2>
-        <div id="ordered-grid">
-          <a class="ordered-item" href="subjects.html">
-            <div class="ordered-item-name">Projects</div>
-            <div class="ordered-item-sub">Frontend & UX</div>
-          </a>
-          <a class="ordered-item" href="visual.html">
-            <div class="ordered-item-name">Visual</div>
-            <div class="ordered-item-sub">Film & photography</div>
-          </a>
-          <a class="ordered-item" href="aboutme.html">
-            <div class="ordered-item-name">About me</div>
-            <div class="ordered-item-sub">Who is Choice?</div>
-          </a>
+  </header>
+  <main>
+    <section class="track" id="track">
+      <div class="stage">
+        <div class="strip" id="strip"></div>
+        <div class="plate" aria-hidden="true"></div>
+        <h1 class="name"><span>Choice</span> <span>Johnson</span></h1>
+        <div class="captions" id="captions" aria-live="polite"></div>
+        <p class="role">Frontend developer &amp; UX designer</p>
+        <div class="meta">
+          <span id="count"></span>
         </div>
       </div>
-    </div>
-  </div>
+    </section>
+    <section class="work" id="work" aria-labelledby="work-title">
+      <p class="mono-label">Selected work</p>
+      <h2 id="work-title">Projects</h2>
+      <div class="cards" id="cards"></div>
+      <a class="all" href="subjects.html">All projects <span aria-hidden="true">&rarr;</span></a>
+    </section>
+    <section class="visual" id="visual" aria-labelledby="visual-title">
+      <p class="mono-label">Film &amp; photography</p>
+      <h2 id="visual-title">Visual</h2>
+      <div class="vgrid" id="vgrid"></div>
+      <a class="all" href="visual.html">All photography &amp; film <span aria-hidden="true">&rarr;</span></a>
+    </section>
+  </main>
 
-  <script src="script/palette.js"></script>
+  <script src="js/home.js"></script>
 </body>
+
 </html>

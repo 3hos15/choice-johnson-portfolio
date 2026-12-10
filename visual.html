@@ -1,144 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Choice Johnson — Visual</title>
+  <title>Choice Johnson Visual</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles/visual.css">
-  <link rel="stylesheet" href="styles/global.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
   <link rel="icon" type="image/png" href="images/starcj.png">
+  <link rel="stylesheet" href="css/visual.css">
 </head>
+
 <body>
-  <input type="checkbox" id="nav-toggle" hidden>
 
-  <nav id="nav">
-    <a class="nav-logo" href="index.html">Choice Johnson :)</a>
-    <div id="nav-links">
-      <a class="nav-link" href="subjects.html">Projects</a>
-      <a class="nav-link nav-link--active" href="visual.html">Visual</a>
-      <a class="nav-link" href="aboutme.html">About me</a>
-      <a class="nav-link" href="contact.html">Contact →</a>
-    </div>
-    <label for="nav-toggle" id="nav-hamburger" aria-label="Toggle menu"></label>
-  </nav>
-
-  <div id="nav-mobile">
-    <a class="nav-mobile-link" href="subjects.html">Projects</a>
-    <a class="nav-mobile-link" href="visual.html">Visual</a>
-    <a class="nav-mobile-link" href="aboutme.html">About me</a>
-    <a class="nav-mobile-link" href="contact.html">Contact →</a>
-  </div>
+  <header class="nav">
+    <a class="nav-logo" href="index.html">Choice Johnson</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="subjects.html">Projects</a>
+      <a href="visual.html" aria-current="page">Visual</a>
+      <a href="aboutme.html">About me</a>
+      <a href="aboutme.html#connect">Contact</a>
+    </nav>
+  </header>
 
   <main id="visual">
 
-    <section id="amfi">
-      <div id="amfi-inner">
+    <header class="page-head">
+      <h1>Visual</h1>
+      <p>Photography and film from my time at AMFI, and the analogue photos I take in my free time.</p>
+    </header>
 
-        <div id="amfi-header">
-          <p id="amfi-label">Photography — AMFI</p>
-          <h2 id="amfi-title">Escaped By The Water, As free as</h2>
-          <p id="amfi-intro">Narrative photography project. <br>
-            A series of images that tell a story. <br><br>
-            Escaped By The Water, As Free As <br>
-            She slips out of one world and into another, moving through water as if it were a secret passage to a dream-like realm. It begins in a bathtub of a forgotten asylum, silent and frozen in time, heavy with the echoes of lives once lived. From there, she drifts into a dark forest pond, where shadows ripple and reality softens, bending around her like it is remembering her name. <br><br>
-            Along the way, she becomes distorted, lost between what she leaves behind and what she has yet to find. Confusion twists her and pulls at her, but she rises again, tethered to something deep inside herself. The journey bends, blurs, and unfolds until she emerges fully, a wide, imperfect smile on her face, a little wild, a little feral, but utterly free. <br><br>
-            A quiet celebration of escape, of reclaiming space, of being finally, completely alive.
-
-
-
-          </p>
+    <section id="amfi" aria-labelledby="amfi-title">
+      <div class="series-head reveal">
+        <p class="mono">Photography, AMFI</p>
+        <h2 id="amfi-title">Escaped By The Water, As Free As</h2>
+        <p class="lede">Narrative photography project. A series of images that tell a story.</p>
+        <div class="story">
+          <p>She slips out of one world and into another, moving through water as if it were a secret passage to a
+            dream-like realm. It begins in a bathtub of a forgotten asylum, silent and frozen in time, heavy with the
+            echoes of lives once lived. From there, she drifts into a dark forest pond, where shadows ripple and reality
+            softens, bending around her like it is remembering her name.</p>
+          <p>Along the way, she becomes distorted, lost between what she leaves behind and what she has yet to find.
+            Confusion twists her and pulls at her, but she rises again, tethered to something deep inside herself. The
+            journey bends, blurs, and unfolds until she emerges fully, a wide, imperfect smile on her face, a little
+            wild, a little feral, but utterly free.</p>
+          <p>A quiet celebration of escape, of reclaiming space, of being finally, completely alive.</p>
         </div>
+      </div>
 
-        <div id="amfi-carousel-wrap">
-          <div id="amfi-carousel">
-            <div class="amfi-slide"><img src="images/freeone.jpg" alt="AMFI photo 1"></div>
-            <div class="amfi-slide"><img src="images/freetwo.JPG" alt="AMFI photo 2"></div>
-            <div class="amfi-slide"><img src="images/freethree.JPG" alt="AMFI photo 3"></div>
-            <div class="amfi-slide"><img src="images/freefour.JPG" alt="AMFI photo 4"></div>
-            <div class="amfi-slide"><img src="images/freefive.jpg" alt="AMFI photo 5"></div>
-            <div class="amfi-slide"><img src="images/freesix.jpeg" alt="AMFI photo 6"></div>
-            <div class="amfi-slide"><img src="images/freeseven.JPG" alt="AMFI photo 7"></div>
-            <div class="amfi-slide"><img src="images/freeeight.JPG" alt="AMFI photo 8"></div>
-            <div class="amfi-slide"><img src="images/freenine.JPG" alt="AMFI photo 9"></div>
-            <div class="amfi-slide"><img src="images/freeten.JPG" alt="AMFI photo 10"></div>
-            <div class="amfi-slide"><img src="images/freeeleven.JPG" alt="AMFI photo 11"></div>
-            <div class="amfi-slide"><img src="images/freetwelve.JPG" alt="AMFI photo 12"></div>
-
-            <div class="amfi-slide amfi-slide--poster">
-              <img src="images/narrative.png" alt="Project poster">
-              <span class="amfi-slide-caption">Poster — A3</span>
-            </div>
-
-          </div>
-
-          <div id="amfi-controls">
-            <button class="amfi-btn" id="amfi-prev" aria-label="Previous">←</button>
-            <span id="amfi-counter">
-              <span id="amfi-current">1</span> / <span id="amfi-total">13</span>
-            </span>
-            <button class="amfi-btn" id="amfi-next" aria-label="Next">→</button>
-          </div>
+      <div class="strip-wrap">
+        <div class="strip" id="strip" tabindex="0" aria-label="Photo series, scroll sideways">
+          <button class="slide" type="button" data-alt="AMFI photo 1" aria-label="Open photo 1"><img
+              src="images/freeone.jpg" alt="AMFI photo 1" loading="lazy" onerror="this.remove()"></button>
+          <button class="slide" type="button" data-alt="AMFI photo 2" aria-label="Open photo 2"><img
+              src="images/freetwo.JPG" alt="AMFI photo 2" loading="lazy" onerror="this.remove()"></button>
+          <button class="slide" type="button" data-alt="AMFI photo 3" aria-label="Open photo 3"><img
+              src="images/freethree.JPG" alt="AMFI photo 3" loading="lazy" onerror="this.remove()"></button>
+          <button class="slide" type="button" data-alt="AMFI photo 4" aria-label="Open photo 4"><img
+              src="images/freefour.JPG" alt="AMFI photo 4" loading="lazy" onerror="this.remove()"></button>
+          <button class="slide" type="button" data-alt="AMFI photo 5" aria-label="Open photo 5"><img
+              src="images/freefive.jpg" alt="AMFI photo 5" loading="lazy" onerror="this.remove()"></button>
+          <button class="slide" type="button" data-alt="AMFI photo 6" aria-label="Open photo 6"><img
+              src="images/freesix.jpeg" alt="AMFI photo 6" loading="lazy" onerror="this.remove()"></button>
+          <button class="slide" type="button" data-alt="AMFI photo 7" aria-label="Open photo 7"><img
+              src="images/freeseven.JPG" alt="AMFI photo 7" loading="lazy" onerror="this.remove()"></button>
+          <button class="slide" type="button" data-alt="AMFI photo 8" aria-label="Open photo 8"><img
+              src="images/freeeight.JPG" alt="AMFI photo 8" loading="lazy" onerror="this.remove()"></button>
+          <button class="slide" type="button" data-alt="AMFI photo 9" aria-label="Open photo 9"><img
+              src="images/freenine.JPG" alt="AMFI photo 9" loading="lazy" onerror="this.remove()"></button>
+          <button class="slide" type="button" data-alt="AMFI photo 10" aria-label="Open photo 10"><img
+              src="images/freeten.JPG" alt="AMFI photo 10" loading="lazy" onerror="this.remove()"></button>
+          <button class="slide" type="button" data-alt="AMFI photo 11" aria-label="Open photo 11"><img
+              src="images/freeeleven.JPG" alt="AMFI photo 11" loading="lazy" onerror="this.remove()"></button>
+          <button class="slide" type="button" data-alt="AMFI photo 12" aria-label="Open photo 12"><img
+              src="images/freetwelve.JPG" alt="AMFI photo 12" loading="lazy" onerror="this.remove()"></button>
+          <button class="slide slide--poster" type="button" data-alt="Project poster" data-cap="Poster, A3"
+            aria-label="Open the project poster"><img src="images/narrative.png" alt="Project poster" loading="lazy"
+              onerror="this.remove()"><span class="cap mono">Poster, A3</span></button>
         </div>
-
       </div>
     </section>
 
-    <!-- short film -->
-    <section id="film">
-      <div id="film-inner">
-        <div id="film-text">
-          <p id="film-label">Short Fashion Film — AMFI</p>
-          <h2 id="film-title">orchid</h2>
-          <p id="film-desc">Orchid is a short fashion film made during the minor Fashion & Visual culture at AMFI, written and co-directed by me. <br> The main question of the film is: "What power do we have over our desires?"
-
-    <br>
-            Orchids are often linked to desire, sensuality, control, and fragility, but also to precision and cultivation. They are delicate and carefully maintained, yet visually strong and striking.
-          </p>
+    <section id="film" aria-labelledby="film-title">
+      <div class="film reveal">
+        <p class="mono">Short fashion film, AMFI</p>
+        <h2 id="film-title">orchid</h2>
+        <div class="film-text">
+          <p>Orchid is a short fashion film made during the minor Fashion &amp; Visual culture at AMFI, written and
+            co-directed by me. The main question of the film is: "What power do we have over our desires?"</p>
+          <p>Orchids are often linked to desire, sensuality, control, and fragility, but also to precision and
+            cultivation. They are delicate and carefully maintained, yet visually strong and striking.</p>
         </div>
-        <div id="film-embed">
-          <iframe
-            src="https://www.youtube.com/embed/ZHl7tUSImuE?si=Pw1_M8GkPiA2RFc3"
-            title="Short film by Choice Johnson"
-            frameborder="0"
+        <div class="film-embed">
+          <iframe src="https://www.youtube.com/embed/ZHl7tUSImuE?si=Pw1_M8GkPiA2RFc3"
+            title="Orchid, a short film by Choice Johnson"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen>
-          </iframe>
+            allowfullscreen></iframe>
         </div>
       </div>
     </section>
 
-    <!-- analogue photography -->
-    <section id="photos">
-      <div id="photos-header">
-        <div id="photos-header-top">
-          <p id="photos-label">Photography</p>
-          <p id="photos-sub">Analogue</p>
-        </div>
-        <p class="photos-intro">I enjoy taking 35mm analogue photos in my free time. There's something about the slower process, winding the film, waiting to see how a shot turns out, that makes me pay closer attention to what I'm looking at. I like the imperfections too: the grain, the light leaks, the fact that you can't just delete a bad frame and try again.</p>
-      </div>
-
-      <div id="photo-table">
-        <div class="photo" data-rot="-3"><img src="images/analogone.jpg" alt="Analogue photo"></div>
-        <div class="photo" data-rot="2"><img src="images/analogtwo.jpg" alt="Analogue photo"></div>
-        <div class="photo" data-rot="-5"><img src="images/analogthree.jpg" alt="Analogue photo"></div>
-        <div class="photo" data-rot="4"><img src="images/analogfour.jpg" alt="Analogue photo"></div>
-        <div class="photo" data-rot="-2"><img src="images/analogfive.jpg" alt="Analogue photo"></div>
-        <div class="photo" data-rot="6"><img src="images/analogsix.jpg" alt="Analogue photo"></div>
-        <div class="photo" data-rot="-4"><img src="images/analogseven.jpg" alt="Analogue photo"></div>
-        <div class="photo" data-rot="3"><img src="images/analogeight.jpg" alt="Analogue photo"></div>
-        <div class="photo" data-rot="-1"><img src="images/analognine.jpg" alt="Analogue photo"></div>
-        <div class="photo" data-rot="5"><img src="images/analogten.jpg" alt="Analogue photo"></div>
-        <div class="photo" data-rot="-6"><img src="images/analogeleven.jpg" alt="Analogue photo"></div>
-        <div class="photo" data-rot="2"><img src="images/analogtwelve.jpg" alt="Analogue photo"></div>
+    <section id="photos" aria-labelledby="photos-label">
+      <div class="note reveal">
+        <p class="mono" id="photos-label">Analogue photography</p>
+        <p>I take 35mm photos in my free time. The slower process, winding the film and waiting to see how a shot turns
+          out, makes me pay closer attention to what I'm looking at. I like the imperfections too: the grain, the light
+          leaks, the frames you can't delete.</p>
+        <a href="index.html">See a selection on the homepage &rarr;</a>
       </div>
     </section>
 
   </main>
 
-  <script src="script/visual.js"></script>
-  <script src="script/palette.js"></script>
+  <dialog id="lightbox" aria-label="Photo viewer">
+    <div class="lb">
+      <button class="close" type="button" id="lb-close" aria-label="Close">&times;</button>
+      <img id="lb-img" src="" alt="">
+      <div class="lb-bar">
+        <button type="button" id="lb-prev" aria-label="Previous photo">&larr;</button>
+        <span id="lb-count"></span>
+        <button type="button" id="lb-next" aria-label="Next photo">&rarr;</button>
+      </div>
+    </div>
+  </dialog>
+
+  <button class="totop" id="totop" type="button">Back to top <svg viewBox="0 0 24 24" aria-hidden="true">
+      <polygon
+        points="12.00,1.50 14.76,8.70 22.46,9.10 16.47,13.95 18.47,21.40 12.00,17.20 5.53,21.40 7.53,13.95 1.54,9.10 9.24,8.70" />
+    </svg></button>
+
+  <script src="js/visual.js"></script>
 </body>
+
 </html>
